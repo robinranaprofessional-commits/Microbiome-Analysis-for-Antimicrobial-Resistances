@@ -1,0 +1,16 @@
+model,fold,balanced_accuracy,precision,recall,f1
+Random forest,1,0.8888888888888888,0.8888888888888888,0.8888888888888888,0.8888888888888888
+Linear SVM,1,0.9444444444444444,0.9,1.0,0.9473684210526315
+Majority baseline,1,0.5,0.0,0.0,0.0
+Random forest,2,1.0,1.0,1.0,1.0
+Linear SVM,2,0.9375,0.8888888888888888,1.0,0.9411764705882353
+Majority baseline,2,0.5,0.0,0.0,0.0
+Random forest,3,1.0,1.0,1.0,1.0
+Linear SVM,3,1.0,1.0,1.0,1.0
+Majority baseline,3,0.5,0.0,0.0,0.0
+Random forest,4,1.0,1.0,1.0,1.0
+Linear SVM,4,1.0,1.0,1.0,1.0
+Majority baseline,4,0.5,0.0,0.0,0.0
+Random forest,5,0.9375,0.8888888888888888,1.0,0.9411764705882353
+Linear SVM,5,0.9375,0.8888888888888888,1.0,0.9411764705882353
+Majority baseline,5,0.5,0.0,0.0,0.0
